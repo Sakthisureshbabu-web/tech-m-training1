@@ -15,5 +15,4 @@ class BankingTest {
 
         assertEquals(new BigDecimal("125.00"), account.getBalance());
     }
-
-    
+}
