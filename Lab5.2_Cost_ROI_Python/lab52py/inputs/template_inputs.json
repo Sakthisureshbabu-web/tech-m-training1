@@ -1,0 +1,23 @@
+{
+  "_note": "Fill every null with your organisation's value (GitHub billing, Finance, Lab 5.1 survey). Then run: python build_roi.py --inputs inputs/my_inputs.json",
+  "currency": "INR",
+  "months": 12,
+  "seats": null,
+  "active_share": null,
+  "seat_price_per_month": null,
+  "included_credits_per_seat_month": null,
+  "credits_used_per_active_user_month": null,
+  "price_per_extra_credit": null,
+  "agent_actions_cost_per_month": null,
+  "tooling_cost_per_month": null,
+  "enablement_one_time": null,
+  "admin_hours_per_month": null,
+  "hours_saved_per_week": null,
+  "working_weeks_per_year": 46,
+  "loaded_hourly_cost": null,
+  "share_of_saved_time_counted": null,
+  "hours_low": null,
+  "hours_high": null,
+  "active_low": null,
+  "active_high": null
+}

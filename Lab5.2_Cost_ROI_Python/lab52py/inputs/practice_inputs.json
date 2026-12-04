@@ -1,0 +1,23 @@
+{
+  "_note": "FICTIONAL classroom values - not GitHub prices, not expected results. Replace with your organisation's numbers.",
+  "currency": "INR",
+  "months": 12,
+  "seats": 200,
+  "active_share": 0.80,
+  "seat_price_per_month": 1500,
+  "included_credits_per_seat_month": 300,
+  "credits_used_per_active_user_month": 450,
+  "price_per_extra_credit": 3.0,
+  "agent_actions_cost_per_month": 40000,
+  "tooling_cost_per_month": 50000,
+  "enablement_one_time": 600000,
+  "admin_hours_per_month": 20,
+  "hours_saved_per_week": 2.0,
+  "working_weeks_per_year": 46,
+  "loaded_hourly_cost": 2000,
+  "share_of_saved_time_counted": 0.50,
+  "hours_low": 1.0,
+  "hours_high": 4.0,
+  "active_low": 0.60,
+  "active_high": 0.95
+}
